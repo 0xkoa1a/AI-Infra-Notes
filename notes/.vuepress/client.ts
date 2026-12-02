@@ -4,6 +4,9 @@ import { defineClientConfig } from "vuepress/client"
 import "katex/dist/katex.min.css"
 
 import EPLoadBalancingMap from "./components/diagrams/EPLoadBalancingMap.vue"
+import FlashAttentionDiagram from "./components/diagrams/FlashAttentionDiagram.vue"
+import FlashAttentionCite from "./components/diagrams/flash-attn/FlashAttentionCite.vue"
+import FlashAttentionReading from "./components/diagrams/flash-attn/FlashAttentionReading.vue"
 import FlashAttentionV4Diagram from "./components/diagrams/FlashAttentionV4Diagram.vue"
 import CriticalPathTimeline from "./components/diagrams/CriticalPathTimeline.vue"
 import ComFuseDiagram from "./components/diagrams/ComFuseDiagram.vue"
@@ -85,6 +88,9 @@ export default defineClientConfig({
     app.component("DeepEPHybridPipeline", DeepEPHybridPipeline)
     app.component("DeepEPPathExplorer", DeepEPPathExplorer)
     app.component("EPLoadBalancingMap", EPLoadBalancingMap)
+    app.component("FlashAttentionDiagram", FlashAttentionDiagram)
+    app.component("FlashAttentionCite", FlashAttentionCite)
+    app.component("FlashAttentionReading", FlashAttentionReading)
     app.component("FlashAttentionV4Diagram", FlashAttentionV4Diagram)
     app.component("DiTDiagram", DiTDiagram)
     app.component("MMDiTDiagram", MMDiTDiagram)
