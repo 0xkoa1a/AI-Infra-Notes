@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import A100Roofline from "./flash-attn/A100Roofline.vue"
 import OnlineSoftmax from "./flash-attn/OnlineSoftmax.vue"
 import TileTraversal from "./flash-attn/TileTraversal.vue"
 import CtaCoverage from "./flash-attn/CtaCoverage.vue"
@@ -9,6 +10,7 @@ import "./flash-attn/figures.scss"
 type FigureView =
   | "attention"
   | "matrix-sizes"
+  | "roofline"
   | "hbm"
   | "softmax"
   | "tiling"
@@ -134,6 +136,7 @@ const kernelEfficiency = [
       </div>
     </div>
   </figure>
+  <A100Roofline v-else-if="view === 'roofline'" />
   <figure v-else-if="view === 'hbm'" class="fa12-figure" aria-label="HBM / Global Memory">
     <svg viewBox="0 0 340 232" width="100%" role="img" aria-label="HBM / Global Memory">
       <defs><marker id="da" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="none" stroke="currentColor" /></marker></defs>
